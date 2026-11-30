@@ -1,9 +1,9 @@
 {
- "version": 4063,
- "file": "web/index.v4063.html.gz",
- "sha256": "d05e37e5ef222da3fbd83fe95192cd0570de0f454b7a2bf2e4358fadc8734f80",
- "size": 642780,
+ "version": 4064,
+ "file": "web/index.v4064.html.gz",
+ "sha256": "3df38b3ce2f54e86b17675b8956769d86cd11bb6fb5849bad8e61c36a3be492d",
+ "size": 650478,
  "min_api": 1,
- "notes": "v4.063 修复宝典「只有截图/无钩号鱼饵卡米」的投稿查不到（索引规则放宽）",
- "ts": 1795725784
+ "notes": "v4.064 优化鱼点数据更新逻辑（API 不通时用 HEAD 指纹兜底）+ 优化启动数据加载（索引分批/惰性初始化）",
+ "ts": 1796009381
 }
