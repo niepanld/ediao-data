@@ -1,9 +1,9 @@
 {
- "version": 4100,
- "file": "web/index.v4100.html.gz",
- "sha256": "bef695d7619c5b241cdc2d24b5ff8e17436a5d290dd79bd9a98aeb8439babaa9",
- "size": 651615,
+ "version": 4101,
+ "file": "web/index.v4101.html.gz",
+ "sha256": "185f56b9865f036621fd00726d41df37c137aa0d4b9db43e40ea4c57099e53cf",
+ "size": 651698,
  "min_api": 1,
- "notes": "v4.100 界面热更：优化程序加载逻辑；调整窗口缩放逻辑",
- "ts": 1796122915
+ "notes": "v4.101 热更：修复咖啡厅订单加载失败的bug；鱼点汇总行只显示总条数（无点位条数并入）",
+ "ts": 1796181295
 }
