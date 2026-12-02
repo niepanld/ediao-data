@@ -1,9 +1,9 @@
 {
- "version": 4101,
- "file": "web/index.v4101.html.gz",
- "sha256": "185f56b9865f036621fd00726d41df37c137aa0d4b9db43e40ea4c57099e53cf",
- "size": 651698,
+ "version": 4102,
+ "file": "web/index.v4102.html.gz",
+ "sha256": "033bc730ba3645a2234c5d3e2b64d5938dd1d4dfcc4aa7b715ac1754b875517f",
+ "size": 651759,
  "min_api": 1,
- "notes": "v4.101 热更：修复咖啡厅订单加载失败的bug；鱼点汇总行只显示总条数（无点位条数并入）",
- "ts": 1796181295
+ "notes": "v4.102 热更：修复白化鲇鱼缺少稀有标记；鱼点汇总行只显示总条数（无点位条数并入）",
+ "ts": 1796189578
 }
