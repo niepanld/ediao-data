@@ -1,9 +1,9 @@
 {
- "version": 4102,
- "file": "web/index.v4102.html.gz",
- "sha256": "033bc730ba3645a2234c5d3e2b64d5938dd1d4dfcc4aa7b715ac1754b875517f",
- "size": 651759,
+ "version": 4103,
+ "file": "web/index.v4103.html.gz",
+ "sha256": "c097271a593b2c51767baf5bda61c7b4b3473ba5577a02c19b85c7dbd9c10ad2",
+ "size": 652310,
  "min_api": 1,
- "notes": "v4.102 热更：修复白化鲇鱼缺少稀有标记；鱼点汇总行只显示总条数（无点位条数并入）",
- "ts": 1796189578
+ "notes": "v4.103 热更：热门鱼点按键增加刷新逻辑（点一次即重读内源数据并重算，无需重启）",
+ "ts": 1796292188
 }
