@@ -1,9 +1,9 @@
 {
- "version": 4103,
- "file": "web/index.v4103.html.gz",
- "sha256": "c097271a593b2c51767baf5bda61c7b4b3473ba5577a02c19b85c7dbd9c10ad2",
- "size": 652310,
+ "version": 4104,
+ "file": "web/index.v4104.html.gz",
+ "sha256": "8b74aa42577735c843e2da0c4a17fcba8c274afa2297032a8c38ad0966f578ad",
+ "size": 652725,
  "min_api": 1,
- "notes": "v4.103 热更：热门鱼点按键增加刷新逻辑（点一次即重读内源数据并重算，无需重启）",
- "ts": 1796292188
+ "notes": "v4.104：游戏端口增加悬浮条（可开关，默认关闭；可拖动·双击复制端口·右键隐藏）",
+ "ts": 1796339258
 }
