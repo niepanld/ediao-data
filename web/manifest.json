@@ -1,9 +1,9 @@
 {
- "version": 4107,
- "file": "web/index.v4107.html.gz",
- "sha256": "4b136455d52c49a04b771a213d9a0c86722759e97d0aa35adda612faee2baaa7",
- "size": 652962,
+ "version": 4108,
+ "file": "web/index.v4108.html.gz",
+ "sha256": "a6dffcbe305de7b268e8e873f65b3d79153c3100dc9f5642142f7189c9e4d7cb",
+ "size": 652898,
  "min_api": 1,
- "notes": "v4.107：开关文案统一为「悬浮窗」",
- "ts": 1796344104
+ "notes": "v4.108：游戏端口悬浮窗完整功能（需重新下载v4.108完整版exe）",
+ "ts": 1796368320
 }
