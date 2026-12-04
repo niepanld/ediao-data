@@ -1,9 +1,9 @@
 {
- "version": 4106,
- "file": "web/index.v4106.html.gz",
- "sha256": "c63fae801cc0133df04567af0d8a78317271915bae47157d01eef9a7e3724637",
- "size": 652967,
+ "version": 4107,
+ "file": "web/index.v4107.html.gz",
+ "sha256": "4b136455d52c49a04b771a213d9a0c86722759e97d0aa35adda612faee2baaa7",
+ "size": 652962,
  "min_api": 1,
- "notes": "v4.106：悬浮条右键菜单宽度按文字自适应（只包住「关闭悬浮窗」）",
- "ts": 1796339817
+ "notes": "v4.107：开关文案统一为「悬浮窗」",
+ "ts": 1796344104
 }
