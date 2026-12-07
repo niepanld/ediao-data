@@ -1,9 +1,9 @@
 {
- "version": 4108,
- "file": "web/index.v4108.html.gz",
- "sha256": "a6dffcbe305de7b268e8e873f65b3d79153c3100dc9f5642142f7189c9e4d7cb",
- "size": 652898,
+ "version": 4109,
+ "file": "web/index.v4109.html.gz",
+ "sha256": "6bef63fb08d73e6496438d515d1eafc3c9c208d3ecc7e4f74febf45adedf9c11",
+ "size": 656235,
  "min_api": 1,
- "notes": "v4.108：游戏端口悬浮窗完整功能（需重新下载v4.108完整版exe）",
- "ts": 1796368320
+ "notes": "v4.109：咖啡厅做任务列、数值测算自适应、悬浮窗自动开监听、端口残留修复、周榜括号归一",
+ "ts": 1796643887
 }
