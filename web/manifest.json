@@ -1,9 +1,9 @@
 {
  "version": 4109,
  "file": "web/index.v4109.html.gz",
- "sha256": "6bef63fb08d73e6496438d515d1eafc3c9c208d3ecc7e4f74febf45adedf9c11",
- "size": 656235,
+ "sha256": "cee768cfde2b9c721e753ad264ea1300053bec800612cffd592e654a3b5bafe9",
+ "size": 655242,
  "min_api": 1,
- "notes": "v4.109：咖啡厅做任务列、数值测算自适应、悬浮窗自动开监听、端口残留修复、周榜括号归一",
- "ts": 1796643887
+ "notes": "v4.109：日志精简为 3 条",
+ "ts": 1796644286
 }
