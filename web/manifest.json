@@ -1,9 +1,9 @@
 {
- "version": 4111,
- "file": "web/index.v4111.html.gz",
- "sha256": "2ec30fed56c44b3a73c63079b377b78615006b3b75f09107332d9816f3c49b66",
- "size": 674005,
+ "version": 4112,
+ "file": "web/index.v4112.html.gz",
+ "sha256": "9cb50f35a93c73a09dc68c5ded554e7a55781f6dd28e9cc68bc473ddd24c6413",
+ "size": 675307,
  "min_api": 4,
  "notes": "﻿星蓝重量数据、咖啡厅订单价格完善",
- "ts": 1797185626
+ "ts": 1797345158
 }
