@@ -1,9 +1,9 @@
 {
- "version": 4112,
- "file": "web/index.v4112.html.gz",
- "sha256": "47bf5c2035d23a09efcafe9958b9c473816ca591ae280be917680ad7e6233523",
- "size": 674363,
- "min_api": 4,
- "notes": "﻿星蓝重量数据、咖啡厅订单价格完善",
- "ts": 1797345204
+ "version": 4113,
+ "file": "web/index.v4113.html.gz",
+ "sha256": "adca42b31919d1f55c912d49384ae0b43f06b95a832ac491609864cc6b0e0162",
+ "size": 698069,
+ "min_api": 5,
+ "notes": "更新鱼种名称、尼龙线数据；增加钓法筛选功能；地图测距增加深度计算",
+ "ts": 1798252243
 }
