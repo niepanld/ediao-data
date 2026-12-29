@@ -1,9 +1,9 @@
 {
- "version": 4113,
- "file": "web/index.v4113.html.gz",
- "sha256": "adca42b31919d1f55c912d49384ae0b43f06b95a832ac491609864cc6b0e0162",
- "size": 698069,
+ "version": 4114,
+ "file": "web/index.v4114.html.gz",
+ "sha256": "0ee2ed772c5f9530f8d337c630eb951d14f87cab1bebb2f4f0cc75bc16d0de11",
+ "size": 711448,
  "min_api": 5,
- "notes": "更新鱼种名称、尼龙线数据；增加钓法筛选功能；地图测距增加深度计算",
- "ts": 1798252243
+ "notes": "更新鱼种名称、尼龙线、鱼轮数据（未完善）；增加钓法筛选功能；地图测距增加深度计算",
+ "ts": 1798553377
 }
